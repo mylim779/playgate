@@ -1,0 +1,36 @@
+{
+ "appid": "3405340",
+ "name": "Megabonk",
+ "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1760445338",
+ "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d6e1b8b1fff6b5b6da2aadedac6626a658ed0ec4/capsule_231x87.jpg?t=1760445338",
+ "type": "game",
+ "genres": [
+  "Action",
+  "Casual",
+  "Indie"
+ ],
+ "categories": [
+  "Single-player",
+  "Steam Achievements",
+  "Full controller support",
+  "Camera Comfort",
+  "Playable without Timed Input",
+  "DualShock Controller Support",
+  "DualShock Controller Support",
+  "DualSense Controller Support",
+  "DualSense Controller Support",
+  "Stereo Sound",
+  "Surround Sound",
+  "Steam Cloud",
+  "Stats",
+  "Steam Leaderboards",
+  "Family Sharing",
+  "Steam Timeline"
+ ],
+ "korean": true,
+ "price": "₩ 6,050",
+ "platforms": [
+  "windows",
+  "linux"
+ ]
+}

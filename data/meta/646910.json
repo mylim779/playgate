@@ -1,0 +1,32 @@
+{
+ "appid": "646910",
+ "name": "The Crew™ 2",
+ "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646910/header.jpg?t=1787130932",
+ "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646910/capsule_231x87.jpg?t=1787130932",
+ "type": "game",
+ "genres": [
+  "Action",
+  "Massively Multiplayer",
+  "Racing"
+ ],
+ "categories": [
+  "Single-player",
+  "Multi-player",
+  "MMO",
+  "PvP",
+  "Online PvP",
+  "Co-op",
+  "Online Co-op",
+  "Steam Achievements",
+  "Captions available",
+  "In-App Purchases",
+  "Partial Controller Support",
+  "Remote Play on Phone",
+  "Remote Play on Tablet"
+ ],
+ "korean": true,
+ "price": "₩ 34,000",
+ "platforms": [
+  "windows"
+ ]
+}

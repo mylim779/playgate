@@ -1,0 +1,32 @@
+{
+ "appid": "1426210",
+ "name": "It Takes Two",
+ "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
+ "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_231x87.jpg?t=1777395376",
+ "type": "game",
+ "genres": [
+  "Action",
+  "Adventure"
+ ],
+ "categories": [
+  "Multi-player",
+  "Co-op",
+  "Online Co-op",
+  "Shared/Split Screen Co-op",
+  "Shared/Split Screen",
+  "Steam Achievements",
+  "Full controller support",
+  "Steam Trading Cards",
+  "DualShock Controller Support",
+  "DualSense Controller Support",
+  "Stereo Sound",
+  "Surround Sound",
+  "Steam Cloud",
+  "Remote Play Together"
+ ],
+ "korean": true,
+ "price": "₩ 44,000",
+ "platforms": [
+  "windows"
+ ]
+}

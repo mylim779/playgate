@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.68.0
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.27.0
+numpy==2.5.5
+langchain-anthropic==1.7.10
+anthropic==2.10.0
+python-dotenv==1.2.4
+httpx==0.28.1

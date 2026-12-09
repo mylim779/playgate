@@ -1,0 +1,474 @@
+{
+ "appid": "1426210",
+ "game": "It Takes Two",
+ "items": {
+  "난이도": {
+   "layer": "A",
+   "n": 7,
+   "pol": {
+    "긍정": 6,
+    "부정": 5,
+    "중립": 2
+   },
+   "level": "중간",
+   "evidence": [
+    "조작 난이도가 아주 기초적인 건 아니라서 초3이상 권장합니다",
+    "너무 어렵지도 쉽지도 않은 적당한 난이도",
+    "난이도도 적당히 어려워서 지루하지 않고"
+   ],
+   "reason": "낮음 2 / 중간 3 / 높음 2 (평균 1.00)",
+   "forced": true,
+   "neg_rate": null
+  },
+  "입문 장벽": {
+   "layer": "A",
+   "n": 2,
+   "pol": {
+    "긍정": 2,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "단계가 적힌 근거 2건으로 부족",
+   "forced": true,
+   "neg_rate": null
+  },
+  "성장·반복": {
+   "layer": "A",
+   "n": 0,
+   "pol": {
+    "긍정": 2,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "단계가 적힌 근거 0건으로 부족",
+   "forced": true,
+   "neg_rate": null
+  },
+  "피로도": {
+   "layer": "A",
+   "n": 7,
+   "pol": {
+    "긍정": 1,
+    "부정": 6,
+    "중립": 0
+   },
+   "level": "높음",
+   "evidence": [
+    "오히려 게임 평소에 안하는 여자친구나 친구 붙잡고 하면 러닝타임이 길어서 고역이에요",
+    "헤어지면 마음이 씨발로 개처아파서 게임 자체를 못켜겠음",
+    "이혼할뻔 했습니다"
+   ],
+   "reason": "낮음 1 / 중간 1 / 높음 5 (평균 1.57)",
+   "forced": true,
+   "neg_rate": null
+  },
+  "경쟁": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "전투·액션": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "소셜 의존": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "협동 조율": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "플레이 호흡": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "시간 압박": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "실패 부담": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "조작 정밀도": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "전략·계획": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "서사·스토리": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "탐험·발견": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "창작·자유도": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "퍼즐·문제해결": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "공포·긴장": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "재플레이": {
+   "layer": "S",
+   "n": 0,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "구조 입력 대기",
+   "forced": true,
+   "neg_rate": null
+  },
+  "시청각": {
+   "layer": "C",
+   "n": 32,
+   "pol": {
+    "긍정": 29,
+    "부정": 3,
+    "중립": 0
+   },
+   "level": "있음",
+   "evidence": [
+    "메이와 코디라는 부부 캐릭터 2분할로 화면이 나뉘어서 나오다가 합쳐지는 연출",
+    "마지막 폭죽에 눈물 한 방울 키스에 눈물 두 방울 엔딩보고 눈물 세 방울"
+   ],
+   "reason": "긍정 언급 리뷰 20%",
+   "forced": true,
+   "neg_rate": null,
+   "share": 0.2
+  },
+  "스토리 호평": {
+   "layer": "C",
+   "n": 31,
+   "pol": {
+    "긍정": 27,
+    "부정": 3,
+    "중립": 1
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "긍정 언급 리뷰 17%로 기준(20%) 미만",
+   "forced": true,
+   "neg_rate": null,
+   "share": 0.17
+  },
+  "콘텐츠": {
+   "layer": "C",
+   "n": 49,
+   "pol": {
+    "긍정": 45,
+    "부정": 3,
+    "중립": 1
+   },
+   "level": "있음",
+   "evidence": [
+    "하나의 기믹을 중심으로 플레이를 확장하기 보단, 게임을 진행하면서 기상천외한 여러 기믹을 사용하여 플레이를 지루하지 않게 만든다",
+    "설득력있게 배치해서 게임의 완성도가 떨어진다고 느끼지 못하게끔 영리한 구성을 한건 이 게임의 가장 큰 장점"
+   ],
+   "reason": "긍정 언급 리뷰 33%",
+   "forced": true,
+   "neg_rate": null,
+   "share": 0.33
+  },
+  "몰입·중독성": {
+   "layer": "C",
+   "n": 31,
+   "pol": {
+    "긍정": 30,
+    "부정": 1,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "긍정 언급 리뷰 26%로 기준(30%) 미만",
+   "forced": true,
+   "neg_rate": null,
+   "share": 0.26
+  },
+  "힐링·편안함": {
+   "layer": "C",
+   "n": 4,
+   "pol": {
+    "긍정": 4,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "긍정 언급 리뷰 4%로 기준(10%) 미만",
+   "forced": true,
+   "neg_rate": null,
+   "share": 0.04
+  },
+  "조작감 호평": {
+   "layer": "C",
+   "n": 3,
+   "pol": {
+    "긍정": 3,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "미확인",
+   "evidence": [],
+   "reason": "긍정 언급 리뷰 2%로 기준(7%) 미만",
+   "forced": true,
+   "neg_rate": null,
+   "share": 0.02
+  },
+  "과금·가격": {
+   "layer": "D",
+   "n": 12,
+   "pol": {
+    "긍정": 8,
+    "부정": 4,
+    "중립": 0
+   },
+   "level": "없음",
+   "evidence": [],
+   "reason": "부정 언급 리뷰 4%, 언급 중 부정 38%",
+   "forced": true,
+   "neg_rate": 0.036
+  },
+  "운영·업데이트": {
+   "layer": "D",
+   "n": 1,
+   "pol": {
+    "긍정": 1,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "없음",
+   "evidence": [],
+   "reason": "리뷰 100건 중 언급 1건으로 거의 거론되지 않음",
+   "forced": true,
+   "neg_rate": 0.0
+  },
+  "기술·안정성": {
+   "layer": "D",
+   "n": 5,
+   "pol": {
+    "긍정": 3,
+    "부정": 2,
+    "중립": 0
+   },
+   "level": "없음",
+   "evidence": [],
+   "reason": "부정 언급 리뷰 2%, 언급 중 부정 45%",
+   "forced": true,
+   "neg_rate": 0.023
+  },
+  "접근성·플랫폼": {
+   "layer": "D",
+   "n": 3,
+   "pol": {
+    "긍정": 3,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "없음",
+   "evidence": [],
+   "reason": "부정 언급 리뷰 0%, 언급 중 부정 0%",
+   "forced": true,
+   "neg_rate": 0.0
+  },
+  "조작 편의": {
+   "layer": "D",
+   "n": 3,
+   "pol": {
+    "긍정": 0,
+    "부정": 2,
+    "중립": 1
+   },
+   "level": "없음",
+   "evidence": [],
+   "reason": "부정 언급 리뷰 2%, 언급 중 부정 71%",
+   "forced": true,
+   "neg_rate": 0.023
+  },
+  "유저 매너": {
+   "layer": "D",
+   "n": 1,
+   "pol": {
+    "긍정": 0,
+    "부정": 0,
+    "중립": 1
+   },
+   "level": "없음",
+   "evidence": [],
+   "reason": "리뷰 100건 중 언급 1건으로 거의 거론되지 않음",
+   "forced": true,
+   "neg_rate": 0.0
+  },
+  "밸런스·공정성": {
+   "layer": "D",
+   "n": 1,
+   "pol": {
+    "긍정": 1,
+    "부정": 0,
+    "중립": 0
+   },
+   "level": "없음",
+   "evidence": [],
+   "reason": "리뷰 100건 중 언급 1건으로 거의 거론되지 않음",
+   "forced": true,
+   "neg_rate": 0.0
+  }
+ }
+}

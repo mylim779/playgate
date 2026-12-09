@@ -1,0 +1,21 @@
+﻿appid,게임,모드,협동필수,한판길이_분,중단가능,실패손실,실패부담_직접,첫완결_시간,시간압박,플레이단위,진행구조,주요활동,조작정밀도,협동조율,경쟁비중,전투비중,전략비중,서사비중,탐험비중,창작비중,퍼즐비중,공포비중,재플레이비중,메모
+1352080,스매시레전드,솔로;협동;PvP,아니오,5,불가,바로재도전,낮음,지속,상시,판,판반복형,대전;액션전투,높음,중간,중심,중심,일부,없음,없음,없음,없음,없음,중심,
+1426210,It Takes Two,협동;PvE,예,자유,저장지점,바로재도전,중간,15,일부,챕터,완결형,플랫포밍;퍼즐풀이,중간,높음,없음,일부,없음,중심,일부,없음,일부,없음,없음,
+1562700,SANABI,솔로,아니오,자유,저장지점,바로재도전,중간,10,일부,챕터,완결형,플랫포밍;액션전투,높음,,없음,일부,없음,중심,일부,없음,없음,없음,없음,
+1625450,Muck,솔로;협동;PvE,아니오,120,불가,이번판처음부터,높음,지속,상시,판,런반복형,생존·제작;액션전투,낮음,중간,없음,중심,일부,없음,일부,일부,없음,없음,중심,플레이어끼리 공격 가능 (모드 아님 / 승패·순위 없음)
+2379780,Balatro,솔로,아니오,30,언제든,이번판처음부터,높음,지속,없음,판,런반복형,덱·빌드,낮음,,없음,없음,중심,없음,없음,없음,일부,없음,중심,
+367520,Hollow Knight,솔로;PvE,아니오,자유,저장지점,앞구간부터,높음,40,일부,기타,완결형,탐험;액션전투;플랫포밍,높음,,없음,중심,없음,일부,중심,없음,없음,없음,일부,
+4025700,두근두근타운,솔로;온라인교류,아니오,자유,언제든,없음,낮음,지속,없음,일,지속형,건축·꾸미기;경영·육성,낮음,낮음,없음,없음,없음,일부,일부,중심,없음,없음,없음,
+413150,Stardew Valley,솔로;협동,아니오,자유,저장지점,바로재도전,낮음,지속,일부,일,지속형,경영·육성;탐험,낮음,낮음,없음,일부,일부,일부,일부,일부,없음,없음,일부,
+960170,DJMAX RESPECT V,솔로;PvP,아니오,3,불가,바로재도전,중간,지속,상시,곡,판반복형,리듬입력,높음,,일부,없음,없음,없음,없음,없음,없음,없음,중심,
+1174180,Red Dead Redemption 2,솔로;협동;PvP,아니오,자유,저장지점,바로재도전,낮음,50,일부,챕터,완결형,사격;탐험;서사·선택,중간,낮음,일부,일부,없음,중심,중심,없음,없음,없음,일부,"상점: Single-player, Multi-player, PvP, Online PvP, Co-op, Online Co-op, Steam Achievements, In-App Purchases"
+1721470,Poppy Playtime,솔로,아니오,45,저장지점,바로재도전,낮음,1,일부,챕터,완결형,퍼즐풀이;탐험,낮음,낮음,없음,없음,없음,일부,일부,없음,일부,중심,없음,"상점: Single-player, Family Sharing"
+1943950,Escape the Backrooms,솔로;협동,아니오,45,저장지점,바로재도전,낮음,10,일부,기타,완결형,탐험;퍼즐풀이,낮음,중간,없음,없음,없음,없음,중심,없음,일부,중심,일부,"상점: Single-player, Multi-player, Co-op, Online Co-op, Steam Achievements, Camera Comfort, Custom Volume Controls, Adjustable Difficulty"
+289070,Sid Meier’s Civilization® VI,솔로;PvP,아니오,150,언제든,없음,낮음,12,없음,판,판반복형,경영·육성;기타,낮음,낮음,일부,일부,중심,없음,일부,없음,없음,없음,중심,"상점: Single-player, Multi-player, PvP, Online PvP, LAN PvP, Shared/Split Screen PvP, Shared/Split Screen, Cross-Platform Multiplayer"
+292030,The Witcher 3: Wild Hunt — Remastered,솔로,아니오,자유,저장지점,바로재도전,낮음,50,일부,기타,완결형,액션전투;탐험;서사·선택,중간,낮음,없음,중심,일부,중심,중심,없음,없음,없음,일부,"상점: Single-player, Steam Achievements, Steam Trading Cards, Steam Workshop, Adjustable Text Size, Camera Comfort, Color Alternatives, Custom Volume Controls"
+3405340,Megabonk,솔로,아니오,20,불가,이번판처음부터,높음,3,상시,판,런반복형,액션전투;덱·빌드,중간,낮음,없음,중심,일부,없음,일부,없음,없음,없음,중심,"상점: Single-player, Steam Achievements, Full controller support, Camera Comfort, Playable without Timed Input, DualShock Controller Support, DualShock Controller Support, DualSense Controller Support"
+620,Portal 2,솔로;협동,아니오,자유,저장지점,바로재도전,낮음,9,없음,챕터,완결형,퍼즐풀이,낮음,높음,없음,없음,없음,일부,없음,일부,중심,없음,없음,"상점: Single-player, Multi-player, Co-op, Online Co-op, Shared/Split Screen Co-op, Shared/Split Screen, Steam Achievements, Full controller support"
+646570,Slay the Spire,솔로,아니오,45,언제든,이번판처음부터,높음,15,없음,판,런반복형,덱·빌드,낮음,낮음,없음,중심,중심,없음,일부,없음,일부,없음,중심,"상점: Single-player, Steam Achievements, Full controller support, Steam Trading Cards, Steam Workshop, Adjustable Text Size, Custom Volume Controls, Mouse Only Option"
+646910,The Crew™ 2,솔로;협동;PvP,아니오,10,불가,바로재도전,낮음,지속,일부,판,지속형,레이싱·스포츠,중간,낮음,일부,없음,없음,없음,일부,일부,없음,없음,일부,"상점: Single-player, Multi-player, MMO, PvP, Online PvP, Co-op, Online Co-op, Steam Achievements"
+728880,Overcooked! 2,솔로;협동;PvP,아니오,5,불가,바로재도전,낮음,10,상시,판,완결형,기타,중간,높음,일부,없음,일부,없음,없음,없음,일부,없음,일부,"상점: Single-player, Multi-player, PvP, Online PvP, Shared/Split Screen PvP, Co-op, Online Co-op, Shared/Split Screen Co-op"
+736260,Baba Is You,솔로,아니오,자유,저장지점,없음,낮음,8,없음,기타,완결형,퍼즐풀이,낮음,낮음,없음,없음,일부,없음,일부,일부,중심,없음,없음,"상점: Single-player, Steam Achievements, DualShock Controller Support, DualShock Controller Support, DualSense Controller Support, DualSense Controller Support, Partial Controller Support, Steam Cloud"
